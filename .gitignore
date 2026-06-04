@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.env
+node_modules/
+*.js
+*.exe
+.idea/
+*.iml
+.vscode/
